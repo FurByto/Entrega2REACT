@@ -1,0 +1,27 @@
+.header{
+    display: flex;
+    position: fixed;
+    background-color: rgba(99, 148, 212, 0.904);
+    padding: 10px;
+    top: 0;
+    left: 0;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center
+    
+}
+
+
+
+li{
+    display: inline-block;
+    padding: 15px;
+    cursor: pointer;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+div{
+    padding: 10px;
+}
+

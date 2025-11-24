@@ -1,0 +1,13 @@
+.img{
+    width: 50px;
+    border: 2px solid black;
+
+}
+
+.CarritoSum{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px;
+    
+}
