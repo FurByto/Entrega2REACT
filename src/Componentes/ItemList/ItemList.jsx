@@ -1,11 +1,12 @@
-import React from 'react'
+
 import Item from '../Item/Item'
 
 const ItemList = ({productos}) => {
       
   return (
     <div>
-        {productos.map(item => <Item key={item.id} {...item}/>)}
+        {productos.map (producto => <Item key={producto.id} nombre={producto.nombre} id={producto.id} precio={producto.precio} img={producto.img} categoria={producto.cat}></Item>)
+        }
 
     </div>
   )

@@ -2,22 +2,37 @@ import React from 'react'
 
 import "./NavBar.css"
 import CartWidjet from '../CartWidget/CartWidget'
+import { Link, NavLink } from 'react-router-dom'
 
 const Navbar = () => {
   return (
     <header className='header'>
-        <h1>Agroinsumos</h1>
         <nav>
+          <h1>
+          <NavLink to ="/">Agroinsumos</NavLink>
+          </h1>
+        
             <ul>
-                <li>Fertilizantes</li>
-                <li>Fungicidas</li>
-                <li>Herbicidas</li>
-                <li>Insecticidas</li>
+                <li>
+                  <NavLink to="/categorias/fertilizantes">Fertilizantes</NavLink>
+                </li>
+                <li>
+                  <NavLink to="/categorias/fungicidas">Fungicidas</NavLink>
+                </li>
+                <li>
+                  <NavLink to="/categorias/herbicidas">Herbicidas</NavLink>
+                </li>
+                <li>
+                  <NavLink to="/categorias/insecticidas">Insecticidas</NavLink>
+                </li>
             </ul>
         </nav>
 
         <div>
-          <CartWidjet/>  
+          <NavLink to="/carrito">
+            <CartWidjet/>  
+          </NavLink>
+          
         </div>        
         
     </header>
